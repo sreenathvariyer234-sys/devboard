@@ -1,0 +1,67 @@
+{
+  "users": [
+    {
+      "_id": "user_1779985129357bmbsq",
+      "name": "Sreenath",
+      "username": "sree1234",
+      "password": "$2a$10$GdYPbmfGmCY9gSjSRGLUTu6gGzT70sLWmgWeyOSzyXtt6IFJ7eMCG",
+      "avatarColor": "#f59e0b",
+      "createdAt": "2026-05-28T16:18:49.357Z"
+    },
+    {
+      "_id": "user_1779985397009srzy1",
+      "name": "venu",
+      "username": "venu123",
+      "password": "$2a$10$yEDthEUat64ovrPmQad3Q...jJ9l1al0wD9SlpGvrWgv0cqi/iRhK",
+      "avatarColor": "#3b82f6",
+      "createdAt": "2026-05-28T16:23:17.009Z"
+    }
+  ],
+  "boards": [
+    {
+      "_id": "board_17799851294328f7xy",
+      "name": "Sprint 1: Core System",
+      "description": "Building our MERN stack application!",
+      "owner": "user_1779985129357bmbsq",
+      "members": [
+        "user_1779985397009srzy1"
+      ],
+      "lists": [
+        {
+          "_id": "list_todo_1779985129432",
+          "name": "To Do",
+          "cards": [],
+          "createdAt": "2026-05-28T16:18:49.432Z"
+        },
+        {
+          "_id": "list_prog_1779985129432",
+          "name": "In Progress",
+          "cards": [],
+          "createdAt": "2026-05-28T16:18:49.432Z"
+        },
+        {
+          "_id": "list_done_1779985129432",
+          "name": "Done",
+          "cards": [
+            {
+              "_id": "card_1779985129435jnuzp",
+              "title": "Integrate WebSockets",
+              "description": "Connect Socket.io room events.",
+              "priority": "high",
+              "assignedTo": [],
+              "createdAt": "2026-05-28T16:18:49.435Z"
+            }
+          ],
+          "createdAt": "2026-05-28T16:18:49.432Z"
+        },
+        {
+          "_id": "list_1779985129434a7vmr",
+          "name": "Q&A Review",
+          "cards": [],
+          "createdAt": "2026-05-28T16:18:49.434Z"
+        }
+      ],
+      "createdAt": "2026-05-28T16:18:49.432Z"
+    }
+  ]
+}
